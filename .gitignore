@@ -1,0 +1,17 @@
+# Simulation output
+sim/build/
+xsim.dir/
+*.wdb
+*.pb
+
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+# Vivado project folder: create the project here so it stays out of the repo
+vivado/
+
+# Python (scapy packet generation)
+__pycache__/
+.venv/
